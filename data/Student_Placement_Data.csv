@@ -1,0 +1,1001 @@
+Student_ID,Gender,Branch,CGPA,Internships,Projects,Certifications,Skills,Placement_Status,Salary_LPA
+101,Female,CE,7.31,3,2,4,Python,Placed,5.31
+102,Female,ECE,9.08,1,1,3,AWS,Placed,8.78
+103,Male,IT,7.84,1,2,1,AWS,Placed,9.4
+104,Male,CSE,8.06,2,3,0,C++,Placed,14.67
+105,Male,CSE,7.16,3,3,2,Java,Placed,7.84
+106,Female,IT,8.7,1,1,1,Data Viz,Placed,14.93
+107,Male,ME,9.47,3,2,3,AWS,Placed,10.62
+108,Male,IT,8.25,0,1,3,Java,Placed,16.53
+109,Male,CE,8.88,1,2,0,Python,Placed,7.21
+110,Male,AI/ML,6.57,3,4,4,C++,Not Placed,0.0
+111,Male,IT,8.1,2,3,4,Python,Placed,8.6
+112,Male,ECE,9.07,1,1,2,Python,Placed,16.2
+113,Female,CSE,8.72,2,2,1,SQL,Not Placed,0.0
+114,Female,AI/ML,8.13,2,5,2,Data Viz,Not Placed,0.0
+115,Male,ECE,9.55,1,2,4,Python,Placed,4.6
+116,Female,CE,9.69,0,2,4,SQL,Placed,10.1
+117,Female,AI/ML,9.42,2,5,3,SQL,Placed,13.34
+118,Female,CSE,6.56,0,4,3,Java,Placed,14.89
+119,Female,IT,7.99,2,2,2,Java,Placed,14.79
+120,Male,ECE,7.88,2,2,1,Python,Placed,6.53
+121,Male,CSE,8.66,0,1,1,Python,Not Placed,0.0
+122,Female,ME,8.52,1,4,0,AWS,Placed,11.89
+123,Female,CSE,8.66,3,5,1,Data Viz,Placed,16.73
+124,Male,CE,7.77,2,4,0,Data Viz,Placed,13.75
+125,Female,CSE,8.43,0,2,1,Data Viz,Placed,14.07
+126,Female,ME,8.41,1,1,0,Java,Placed,7.34
+127,Female,ME,7.03,0,3,1,AWS,Not Placed,0.0
+128,Male,CE,7.88,0,2,1,AWS,Placed,5.79
+129,Male,ECE,9.01,3,3,0,Python,Placed,8.7
+130,Male,ME,6.64,3,4,4,SQL,Placed,10.7
+131,Female,CE,9.63,3,4,4,AWS,Placed,17.22
+132,Male,AI/ML,8.41,1,5,3,AWS,Not Placed,0.0
+133,Female,CSE,8.2,2,1,3,AWS,Placed,13.76
+134,Male,IT,9.43,0,3,3,Java,Placed,10.96
+135,Female,AI/ML,6.69,0,2,1,Python,Not Placed,0.0
+136,Male,IT,7.18,1,5,2,C++,Not Placed,0.0
+137,Male,CSE,9.61,3,3,3,Data Viz,Placed,8.19
+138,Male,IT,7.2,1,4,3,AWS,Placed,14.08
+139,Female,ME,9.58,1,3,4,Java,Placed,13.68
+140,Male,AI/ML,9.55,2,4,4,C++,Placed,15.25
+141,Male,ECE,8.49,2,4,4,SQL,Placed,7.54
+142,Female,CE,7.39,1,5,3,Data Viz,Not Placed,0.0
+143,Female,CE,7.99,2,1,1,Java,Placed,6.4
+144,Male,CE,9.21,1,3,0,Python,Placed,10.19
+145,Female,AI/ML,9.38,3,5,3,Java,Not Placed,0.0
+146,Male,CE,6.68,0,5,3,Data Viz,Not Placed,0.0
+147,Female,CE,9.5,0,3,3,C++,Placed,11.19
+148,Male,CE,8.45,1,2,4,Java,Placed,9.27
+149,Female,IT,6.75,2,2,0,SQL,Not Placed,0.0
+150,Male,CSE,6.59,0,1,2,Java,Placed,16.55
+151,Female,ME,7.13,1,4,0,C++,Placed,7.03
+152,Male,ECE,8.03,0,4,4,SQL,Placed,14.68
+153,Male,IT,8.83,3,2,4,Data Viz,Placed,8.57
+154,Male,CSE,7.13,0,2,1,Python,Placed,17.4
+155,Female,CE,9.06,0,5,1,C++,Not Placed,0.0
+156,Female,CE,8.46,3,4,2,AWS,Placed,10.98
+157,Female,ME,6.84,0,4,0,SQL,Placed,14.13
+158,Female,CSE,6.55,1,1,0,Data Viz,Placed,16.88
+159,Male,ME,8.0,1,3,4,C++,Placed,13.85
+160,Male,ME,9.29,3,2,3,Data Viz,Placed,14.22
+161,Female,ECE,7.49,1,1,1,C++,Placed,9.6
+162,Male,ECE,7.79,1,4,4,SQL,Placed,11.54
+163,Male,IT,7.06,1,2,1,Python,Placed,8.52
+164,Male,CSE,8.2,2,4,1,Python,Placed,6.96
+165,Male,ME,6.61,1,3,3,AWS,Not Placed,0.0
+166,Male,IT,7.28,0,4,0,Java,Not Placed,0.0
+167,Male,AI/ML,8.24,0,3,3,C++,Not Placed,0.0
+168,Male,AI/ML,8.32,2,5,2,Data Viz,Placed,9.62
+169,Female,ECE,8.77,1,4,4,Python,Placed,7.25
+170,Male,IT,7.1,1,1,0,C++,Placed,10.26
+171,Female,CE,8.18,1,1,1,C++,Placed,17.97
+172,Male,CE,9.72,0,4,1,Java,Placed,15.92
+173,Female,AI/ML,9.45,2,3,4,C++,Not Placed,0.0
+174,Male,ME,7.51,0,3,4,C++,Placed,17.21
+175,Male,ECE,7.88,0,3,2,Data Viz,Placed,12.48
+176,Male,CE,8.82,3,2,1,Java,Not Placed,0.0
+177,Female,CSE,6.95,1,3,4,AWS,Placed,13.36
+178,Male,CE,6.97,3,5,0,SQL,Placed,12.41
+179,Male,ECE,6.73,2,2,4,Java,Placed,15.99
+180,Female,ECE,7.09,1,2,3,C++,Placed,12.13
+181,Female,ECE,8.51,2,3,2,Data Viz,Placed,8.42
+182,Male,AI/ML,8.12,0,5,2,Java,Placed,5.32
+183,Female,ECE,6.72,2,5,1,Data Viz,Placed,11.82
+184,Male,ME,7.8,1,3,2,SQL,Placed,6.97
+185,Male,ECE,8.51,1,3,1,Java,Placed,9.12
+186,Male,CE,7.68,2,2,1,Data Viz,Not Placed,0.0
+187,Female,CE,7.32,0,2,4,C++,Not Placed,0.0
+188,Male,AI/ML,9.64,1,3,0,Data Viz,Placed,15.2
+189,Female,CSE,7.49,3,2,1,SQL,Placed,6.38
+190,Male,CE,7.07,2,3,4,Data Viz,Not Placed,0.0
+191,Male,ME,8.36,1,1,2,SQL,Placed,8.51
+192,Female,ME,9.24,3,1,1,C++,Not Placed,0.0
+193,Female,ECE,7.56,1,1,1,C++,Placed,15.0
+194,Male,AI/ML,9.67,0,3,4,SQL,Placed,4.98
+195,Male,IT,7.83,2,3,4,Python,Placed,5.97
+196,Female,AI/ML,8.55,3,4,3,C++,Not Placed,0.0
+197,Male,IT,9.4,1,4,0,Data Viz,Placed,8.24
+198,Female,IT,6.88,0,1,3,SQL,Placed,12.8
+199,Female,ECE,6.82,1,5,0,Java,Placed,15.31
+200,Female,ECE,8.07,1,5,3,Data Viz,Placed,10.82
+201,Female,CSE,9.36,2,2,2,Java,Placed,17.27
+202,Female,AI/ML,7.93,0,5,3,Java,Placed,11.01
+203,Female,ECE,7.96,0,4,1,Java,Not Placed,0.0
+204,Male,AI/ML,8.27,3,1,4,AWS,Placed,17.87
+205,Female,CSE,7.34,1,1,0,AWS,Not Placed,0.0
+206,Female,ME,7.7,1,1,4,Data Viz,Placed,6.72
+207,Female,CE,9.3,3,4,1,AWS,Placed,6.22
+208,Female,ECE,8.05,3,2,3,SQL,Not Placed,0.0
+209,Male,AI/ML,8.63,2,2,2,AWS,Not Placed,0.0
+210,Male,CE,9.43,2,4,4,C++,Placed,8.88
+211,Male,AI/ML,8.91,0,2,2,Data Viz,Not Placed,0.0
+212,Male,IT,7.02,2,3,2,AWS,Not Placed,0.0
+213,Male,CE,7.56,0,1,4,Data Viz,Placed,12.66
+214,Female,ECE,9.37,3,1,0,Data Viz,Not Placed,0.0
+215,Female,CE,8.94,3,3,1,SQL,Not Placed,0.0
+216,Male,ECE,8.53,1,5,0,Python,Placed,16.39
+217,Male,ECE,8.29,3,4,4,Java,Placed,10.79
+218,Female,IT,9.23,3,2,0,C++,Placed,12.97
+219,Female,ECE,9.35,2,2,2,Python,Placed,14.95
+220,Female,CE,9.34,3,2,2,SQL,Placed,5.7
+221,Female,ECE,8.45,0,1,4,Data Viz,Placed,12.92
+222,Male,ECE,7.59,1,5,3,Python,Not Placed,0.0
+223,Male,CSE,9.21,1,1,4,Python,Placed,4.96
+224,Male,IT,7.0,3,5,2,Java,Placed,13.03
+225,Male,ME,9.33,1,3,4,AWS,Placed,5.26
+226,Female,ME,8.51,1,5,3,Data Viz,Placed,6.8
+227,Male,AI/ML,7.0,2,3,4,Java,Placed,12.85
+228,Female,AI/ML,8.83,0,5,2,Data Viz,Not Placed,0.0
+229,Female,ECE,9.52,1,4,3,Java,Not Placed,0.0
+230,Male,CE,9.43,1,2,3,Data Viz,Placed,13.59
+231,Male,CSE,7.21,0,1,0,C++,Not Placed,0.0
+232,Female,CE,8.32,0,1,3,Python,Placed,11.76
+233,Male,ME,9.19,2,5,4,Data Viz,Placed,4.51
+234,Female,ME,8.37,3,1,2,Java,Placed,7.18
+235,Female,ECE,7.76,2,4,2,AWS,Placed,4.6
+236,Male,CSE,8.6,2,1,0,C++,Placed,7.71
+237,Female,CE,9.15,0,1,0,AWS,Placed,9.88
+238,Male,AI/ML,9.08,1,5,4,Java,Placed,15.24
+239,Male,ME,8.5,2,2,2,C++,Not Placed,0.0
+240,Male,CSE,8.41,3,1,4,SQL,Not Placed,0.0
+241,Male,CSE,7.7,2,3,2,Python,Placed,13.43
+242,Male,IT,7.0,3,2,3,Java,Placed,8.6
+243,Female,CSE,7.92,0,1,3,C++,Placed,8.63
+244,Male,ECE,6.66,1,1,0,Python,Not Placed,0.0
+245,Female,ME,9.69,0,4,1,Data Viz,Placed,9.71
+246,Male,CE,8.7,1,5,1,Python,Placed,10.37
+247,Female,ECE,8.23,1,3,4,C++,Not Placed,0.0
+248,Male,ECE,7.3,1,5,0,Python,Placed,12.41
+249,Female,AI/ML,6.57,3,3,4,Python,Placed,6.19
+250,Male,AI/ML,6.66,1,3,4,Data Viz,Placed,9.99
+251,Male,AI/ML,8.3,0,2,3,SQL,Placed,15.07
+252,Male,CSE,9.11,3,1,0,Java,Placed,14.43
+253,Female,CE,7.42,3,5,4,C++,Placed,9.91
+254,Female,CE,7.65,0,5,1,Python,Placed,9.76
+255,Male,AI/ML,8.73,2,2,3,Python,Not Placed,0.0
+256,Female,IT,7.18,3,4,4,Python,Placed,12.42
+257,Male,AI/ML,9.72,3,2,0,Data Viz,Not Placed,0.0
+258,Male,IT,6.72,1,2,3,Java,Placed,5.21
+259,Male,ECE,7.75,0,4,1,AWS,Placed,10.23
+260,Female,ME,9.0,3,5,3,C++,Not Placed,0.0
+261,Female,ME,8.44,0,3,0,AWS,Placed,5.45
+262,Female,ECE,7.03,1,2,3,Data Viz,Placed,12.8
+263,Male,AI/ML,6.78,2,5,3,AWS,Placed,6.91
+264,Female,CSE,7.6,1,5,0,SQL,Placed,8.99
+265,Female,IT,7.56,3,5,2,Python,Placed,7.55
+266,Female,CE,9.7,3,2,2,C++,Not Placed,0.0
+267,Female,ECE,9.22,1,3,0,C++,Not Placed,0.0
+268,Male,AI/ML,9.75,3,2,1,Data Viz,Placed,7.87
+269,Female,IT,7.53,1,5,0,Python,Placed,15.61
+270,Male,CE,6.82,2,3,0,Data Viz,Placed,17.71
+271,Male,CE,9.25,0,4,1,AWS,Placed,10.19
+272,Male,CE,8.29,0,1,3,Java,Placed,8.77
+273,Male,CE,7.56,0,1,2,SQL,Placed,16.34
+274,Male,AI/ML,9.31,2,1,1,AWS,Not Placed,0.0
+275,Female,AI/ML,9.0,0,2,2,Java,Placed,13.96
+276,Female,ME,8.79,2,1,0,C++,Placed,14.65
+277,Female,CE,6.67,3,1,4,C++,Placed,5.39
+278,Female,ECE,8.15,1,1,3,Python,Placed,16.31
+279,Female,ME,6.55,2,5,2,C++,Placed,13.88
+280,Female,CE,6.69,3,4,4,Data Viz,Placed,15.81
+281,Female,CSE,8.41,3,5,0,Data Viz,Placed,15.86
+282,Male,AI/ML,7.96,1,1,3,Java,Not Placed,0.0
+283,Male,ECE,7.14,2,2,2,SQL,Not Placed,0.0
+284,Male,ECE,8.67,2,4,2,SQL,Placed,15.63
+285,Male,ECE,8.52,3,4,4,Python,Placed,13.58
+286,Female,ME,7.98,0,1,2,Data Viz,Placed,14.83
+287,Male,ECE,9.26,3,1,0,Java,Placed,10.1
+288,Male,IT,7.31,3,3,0,Python,Not Placed,0.0
+289,Female,ECE,9.77,3,3,1,Python,Placed,8.66
+290,Male,CE,9.55,3,4,4,SQL,Placed,8.86
+291,Female,CSE,7.78,3,3,2,Java,Placed,13.31
+292,Male,CE,7.9,1,3,3,SQL,Placed,17.52
+293,Male,ME,7.73,2,3,0,Data Viz,Placed,14.24
+294,Female,ECE,8.67,3,3,2,Java,Placed,11.39
+295,Male,AI/ML,7.42,0,1,4,Python,Placed,6.01
+296,Female,AI/ML,8.04,0,3,4,Data Viz,Not Placed,0.0
+297,Male,CSE,7.25,3,5,4,C++,Placed,7.03
+298,Female,AI/ML,8.82,0,4,0,C++,Placed,12.82
+299,Male,ECE,9.48,1,3,1,C++,Placed,10.12
+300,Male,CSE,9.47,0,5,2,C++,Placed,12.6
+301,Male,CE,9.33,1,2,2,C++,Placed,11.82
+302,Male,CSE,8.62,2,3,2,C++,Placed,7.88
+303,Female,ECE,8.77,0,5,3,AWS,Placed,4.51
+304,Male,ECE,7.14,1,1,3,AWS,Placed,12.37
+305,Female,ECE,9.05,0,1,3,SQL,Placed,17.03
+306,Female,ECE,6.78,3,1,1,Python,Placed,12.54
+307,Female,ME,8.5,1,2,0,Data Viz,Not Placed,0.0
+308,Female,ME,7.77,3,1,4,Data Viz,Placed,5.48
+309,Male,CE,7.37,2,4,3,Java,Not Placed,0.0
+310,Female,CSE,9.68,3,5,1,Python,Placed,4.88
+311,Female,IT,7.24,3,4,4,AWS,Not Placed,0.0
+312,Female,IT,6.92,0,1,0,Java,Not Placed,0.0
+313,Female,CSE,7.1,0,5,0,SQL,Placed,17.42
+314,Male,AI/ML,9.5,0,4,4,AWS,Placed,15.63
+315,Female,AI/ML,9.19,2,2,3,AWS,Placed,16.45
+316,Female,IT,8.66,3,5,0,AWS,Not Placed,0.0
+317,Male,CE,8.09,2,4,1,Java,Not Placed,0.0
+318,Male,CSE,8.18,2,1,1,C++,Placed,11.87
+319,Male,CSE,7.22,0,3,2,C++,Not Placed,0.0
+320,Female,CSE,9.02,2,4,4,AWS,Placed,7.12
+321,Female,CSE,6.53,3,3,3,SQL,Not Placed,0.0
+322,Female,ECE,9.18,3,1,1,C++,Placed,11.34
+323,Male,AI/ML,8.5,3,5,3,Python,Placed,10.48
+324,Female,AI/ML,7.82,2,2,3,C++,Placed,17.52
+325,Male,ME,9.06,1,3,2,SQL,Placed,15.96
+326,Female,CE,6.54,1,4,0,SQL,Not Placed,0.0
+327,Female,CE,7.32,3,4,4,C++,Placed,9.31
+328,Female,IT,9.46,2,5,3,Java,Not Placed,0.0
+329,Female,CE,9.21,3,5,4,AWS,Placed,11.07
+330,Female,CE,7.07,0,1,1,Data Viz,Placed,17.42
+331,Female,CSE,7.15,2,5,3,C++,Placed,5.79
+332,Female,CE,7.94,2,5,0,Python,Placed,4.88
+333,Male,ME,9.59,1,3,3,Java,Placed,11.63
+334,Male,ME,9.76,1,2,4,AWS,Placed,5.13
+335,Male,CSE,9.59,1,4,0,Data Viz,Placed,10.61
+336,Female,CE,7.93,1,5,4,Data Viz,Not Placed,0.0
+337,Male,ECE,7.23,0,2,2,AWS,Not Placed,0.0
+338,Male,CE,9.03,2,2,4,C++,Placed,6.19
+339,Male,CE,8.08,0,1,0,AWS,Placed,15.0
+340,Female,CSE,6.6,3,3,3,Python,Placed,5.96
+341,Female,IT,7.21,2,4,1,Data Viz,Placed,9.53
+342,Female,ECE,9.72,0,5,0,Data Viz,Placed,9.94
+343,Male,CE,7.69,3,3,4,SQL,Placed,14.49
+344,Male,ME,6.97,3,1,4,Python,Placed,4.75
+345,Female,ME,7.34,1,4,0,AWS,Not Placed,0.0
+346,Male,ME,8.36,0,2,0,C++,Placed,10.53
+347,Female,ME,7.87,1,5,0,Python,Not Placed,0.0
+348,Female,CSE,8.3,0,5,2,Python,Placed,11.24
+349,Female,AI/ML,9.46,2,4,0,Data Viz,Not Placed,0.0
+350,Female,ECE,6.82,3,3,2,Java,Placed,5.24
+351,Female,AI/ML,6.52,0,4,4,AWS,Placed,14.79
+352,Male,ME,7.07,2,2,1,Python,Placed,6.68
+353,Female,ECE,7.27,0,3,1,Java,Placed,5.78
+354,Male,IT,6.87,1,2,4,AWS,Placed,12.56
+355,Female,CSE,8.85,1,3,0,C++,Placed,14.82
+356,Female,CSE,7.02,0,5,1,Python,Placed,6.76
+357,Male,AI/ML,8.5,2,4,2,AWS,Placed,14.0
+358,Male,CE,8.9,1,4,2,AWS,Placed,6.23
+359,Male,CE,7.4,2,4,0,AWS,Placed,12.49
+360,Male,ECE,7.32,1,5,2,Python,Not Placed,0.0
+361,Female,AI/ML,8.43,2,1,4,C++,Placed,13.73
+362,Female,CSE,6.56,0,2,1,SQL,Not Placed,0.0
+363,Male,CSE,8.34,3,4,3,SQL,Placed,14.94
+364,Male,AI/ML,8.75,3,5,0,C++,Placed,5.85
+365,Female,CE,8.39,2,4,4,Java,Placed,6.65
+366,Female,IT,9.02,1,5,4,AWS,Placed,17.34
+367,Female,ME,6.71,1,4,0,C++,Placed,12.97
+368,Female,CSE,9.62,2,1,4,C++,Placed,15.8
+369,Male,CSE,6.72,2,4,1,Java,Placed,12.19
+370,Female,CE,6.78,1,5,0,Java,Placed,16.32
+371,Male,CSE,9.38,0,5,1,SQL,Placed,11.25
+372,Female,AI/ML,8.42,2,2,3,Data Viz,Placed,13.54
+373,Male,CSE,8.09,0,1,1,AWS,Placed,15.64
+374,Male,AI/ML,7.28,3,2,2,Data Viz,Placed,13.14
+375,Female,IT,7.69,1,4,0,Python,Placed,17.33
+376,Female,IT,9.34,1,5,2,AWS,Placed,9.73
+377,Female,ME,9.69,1,2,4,C++,Placed,11.03
+378,Female,AI/ML,7.67,2,5,1,Python,Placed,9.55
+379,Male,AI/ML,7.64,2,2,1,C++,Not Placed,0.0
+380,Male,ECE,7.23,1,2,0,AWS,Placed,15.53
+381,Male,CE,7.67,1,4,1,C++,Not Placed,0.0
+382,Female,CE,8.54,3,5,1,SQL,Not Placed,0.0
+383,Male,ECE,8.17,1,2,4,AWS,Placed,11.8
+384,Female,CSE,6.55,3,4,1,C++,Placed,10.28
+385,Female,ECE,6.6,1,1,0,SQL,Placed,6.95
+386,Female,CE,8.3,0,2,1,Data Viz,Not Placed,0.0
+387,Female,AI/ML,9.54,3,3,3,Data Viz,Placed,9.59
+388,Male,CSE,6.54,1,5,2,C++,Placed,9.29
+389,Female,CE,6.66,2,4,4,AWS,Placed,12.31
+390,Male,CE,9.69,0,5,3,Java,Placed,7.57
+391,Female,CE,9.79,0,1,3,Data Viz,Placed,10.32
+392,Female,AI/ML,7.17,3,2,0,Java,Placed,17.88
+393,Female,AI/ML,8.15,1,3,2,SQL,Not Placed,0.0
+394,Male,IT,7.61,0,5,0,C++,Not Placed,0.0
+395,Female,ECE,7.46,1,1,4,C++,Not Placed,0.0
+396,Male,IT,7.45,2,5,1,SQL,Placed,6.47
+397,Male,IT,6.52,0,1,4,Java,Placed,16.38
+398,Male,ME,7.03,1,5,3,Java,Placed,10.45
+399,Male,ME,8.16,2,2,3,Java,Placed,6.05
+400,Male,CSE,9.26,3,3,4,Python,Placed,17.98
+401,Female,ECE,7.47,1,5,1,Data Viz,Placed,9.05
+402,Female,ECE,7.54,3,4,2,Data Viz,Placed,7.34
+403,Female,AI/ML,7.13,2,3,1,Java,Placed,8.12
+404,Female,IT,8.89,0,2,1,AWS,Placed,11.52
+405,Male,IT,8.66,1,1,2,Data Viz,Not Placed,0.0
+406,Female,CE,8.78,2,4,1,Data Viz,Placed,17.95
+407,Male,CE,8.98,1,3,1,AWS,Not Placed,0.0
+408,Female,AI/ML,7.56,1,5,3,Python,Not Placed,0.0
+409,Male,ECE,8.02,1,3,3,C++,Placed,13.68
+410,Female,IT,9.33,1,4,3,AWS,Placed,8.3
+411,Female,CSE,8.31,1,1,4,SQL,Placed,12.23
+412,Male,AI/ML,8.08,2,3,1,Java,Placed,10.19
+413,Female,ECE,8.8,1,1,4,Java,Placed,13.47
+414,Female,CSE,7.81,0,1,4,Python,Placed,15.65
+415,Female,CE,7.01,1,2,4,AWS,Placed,15.72
+416,Female,CE,9.2,0,5,4,Java,Placed,14.14
+417,Female,ME,8.85,0,4,2,C++,Placed,15.0
+418,Female,CSE,8.31,1,5,3,C++,Placed,6.76
+419,Female,IT,8.61,0,1,3,AWS,Placed,17.88
+420,Male,ME,8.4,0,3,1,Python,Placed,6.08
+421,Male,IT,8.18,2,1,0,Java,Placed,5.08
+422,Male,AI/ML,8.11,1,5,3,Python,Placed,15.61
+423,Male,CE,7.39,1,5,4,Data Viz,Not Placed,0.0
+424,Male,ECE,7.48,3,5,2,Python,Placed,7.94
+425,Female,ECE,8.97,3,3,2,Java,Placed,12.78
+426,Male,IT,9.19,3,5,3,Python,Placed,8.53
+427,Female,ME,9.79,0,1,4,Java,Not Placed,0.0
+428,Female,CSE,6.68,1,3,4,SQL,Not Placed,0.0
+429,Female,CE,8.94,2,5,0,AWS,Placed,5.01
+430,Female,AI/ML,6.73,2,4,4,SQL,Placed,15.85
+431,Female,IT,9.54,1,5,3,AWS,Not Placed,0.0
+432,Female,CSE,8.75,2,1,2,Python,Placed,17.39
+433,Female,CE,9.11,1,2,0,AWS,Placed,15.3
+434,Male,IT,7.2,3,2,2,Python,Placed,8.04
+435,Male,CSE,9.05,0,3,4,C++,Placed,11.41
+436,Female,ME,9.17,0,1,0,SQL,Placed,17.42
+437,Male,ME,8.3,3,2,3,Data Viz,Placed,10.4
+438,Female,IT,9.03,3,3,4,Python,Placed,12.41
+439,Female,ME,7.52,3,5,1,Data Viz,Placed,5.54
+440,Male,AI/ML,7.34,3,2,0,Java,Placed,9.13
+441,Male,ME,9.32,2,4,4,SQL,Placed,12.74
+442,Female,ECE,6.72,0,1,0,Python,Placed,10.78
+443,Female,CSE,7.15,0,4,4,AWS,Not Placed,0.0
+444,Male,AI/ML,8.38,3,2,4,AWS,Placed,15.38
+445,Female,AI/ML,8.07,0,4,0,Python,Not Placed,0.0
+446,Male,ECE,8.83,1,2,4,AWS,Placed,8.03
+447,Female,IT,8.01,3,4,3,SQL,Not Placed,0.0
+448,Female,ECE,8.78,2,1,3,Java,Placed,16.03
+449,Male,ME,6.66,0,2,3,Python,Placed,17.14
+450,Male,AI/ML,7.9,0,1,3,Python,Placed,15.34
+451,Male,CSE,6.53,2,2,4,SQL,Not Placed,0.0
+452,Male,ECE,7.46,1,3,1,Python,Not Placed,0.0
+453,Female,IT,8.05,1,3,1,C++,Placed,17.63
+454,Female,ME,6.99,0,3,2,Python,Placed,15.26
+455,Male,ECE,6.99,2,2,3,SQL,Placed,14.96
+456,Female,CSE,7.71,0,1,2,Java,Placed,14.48
+457,Female,IT,7.3,0,4,0,Java,Not Placed,0.0
+458,Male,CSE,9.31,2,2,3,Python,Placed,7.58
+459,Female,CSE,8.2,1,5,0,AWS,Not Placed,0.0
+460,Male,IT,6.51,2,1,3,AWS,Placed,16.54
+461,Female,ECE,6.91,0,5,1,SQL,Placed,5.61
+462,Male,IT,8.18,1,1,2,AWS,Placed,4.77
+463,Female,IT,9.11,1,5,0,C++,Not Placed,0.0
+464,Male,IT,9.11,3,2,3,C++,Placed,17.46
+465,Female,CSE,6.77,3,4,0,SQL,Placed,8.99
+466,Female,ME,7.73,0,1,4,C++,Placed,17.0
+467,Female,ECE,9.42,1,3,4,C++,Placed,15.02
+468,Male,IT,8.62,3,1,3,C++,Not Placed,0.0
+469,Male,CE,6.86,3,4,1,AWS,Placed,6.53
+470,Female,CE,9.57,1,1,3,SQL,Placed,9.08
+471,Female,CSE,9.43,3,1,3,Data Viz,Placed,6.19
+472,Female,IT,6.9,2,3,2,AWS,Not Placed,0.0
+473,Female,IT,7.37,3,4,3,C++,Placed,4.88
+474,Female,ME,9.62,1,3,0,Java,Placed,7.12
+475,Male,CE,6.51,0,2,0,Data Viz,Placed,8.67
+476,Female,AI/ML,7.07,3,5,3,SQL,Placed,8.76
+477,Male,CE,9.8,1,3,0,Python,Placed,17.39
+478,Male,IT,6.56,0,4,2,SQL,Not Placed,0.0
+479,Male,CE,7.31,0,5,3,Data Viz,Placed,9.02
+480,Female,CE,8.29,1,5,4,Java,Placed,16.0
+481,Male,CE,8.4,2,3,2,C++,Placed,6.42
+482,Female,CSE,7.32,0,1,4,AWS,Not Placed,0.0
+483,Male,IT,8.36,0,5,3,C++,Placed,14.18
+484,Male,CE,8.81,3,1,0,AWS,Placed,14.13
+485,Male,ME,8.08,3,4,0,Data Viz,Placed,5.25
+486,Male,AI/ML,6.89,1,1,2,AWS,Placed,4.82
+487,Male,ME,8.53,1,1,4,AWS,Not Placed,0.0
+488,Female,ECE,8.47,2,5,4,AWS,Placed,6.41
+489,Male,ME,9.67,1,1,0,AWS,Not Placed,0.0
+490,Female,ME,6.51,0,3,0,SQL,Placed,16.19
+491,Male,IT,9.5,1,3,4,Java,Placed,14.76
+492,Male,CSE,6.9,2,3,0,Java,Placed,12.65
+493,Female,ME,9.08,2,3,1,SQL,Placed,9.99
+494,Female,AI/ML,9.62,3,1,0,AWS,Placed,17.58
+495,Female,CSE,8.31,1,5,2,Java,Not Placed,0.0
+496,Male,CSE,8.16,3,1,4,C++,Placed,15.03
+497,Female,ME,6.82,1,2,1,C++,Not Placed,0.0
+498,Female,ECE,7.26,1,5,4,Data Viz,Placed,9.68
+499,Male,CSE,6.73,0,2,3,AWS,Not Placed,0.0
+500,Male,CE,9.66,3,2,0,Data Viz,Not Placed,0.0
+501,Male,CE,8.0,0,1,4,AWS,Placed,15.92
+502,Male,AI/ML,8.03,0,5,3,Data Viz,Placed,13.32
+503,Male,CE,7.56,3,4,1,C++,Placed,9.39
+504,Male,ECE,8.13,0,3,1,Data Viz,Placed,15.87
+505,Male,ME,9.45,2,2,4,Data Viz,Placed,13.55
+506,Male,CSE,8.25,2,3,3,Data Viz,Not Placed,0.0
+507,Female,IT,8.05,3,5,3,AWS,Placed,6.69
+508,Male,ME,8.11,2,4,0,SQL,Placed,13.39
+509,Female,CSE,7.38,0,2,4,SQL,Placed,15.49
+510,Male,IT,6.82,0,3,2,Data Viz,Placed,13.48
+511,Female,CSE,8.21,1,4,3,AWS,Placed,16.47
+512,Male,CE,8.91,3,1,3,Data Viz,Placed,9.65
+513,Female,ECE,6.88,1,4,2,C++,Not Placed,0.0
+514,Female,ME,7.09,1,5,2,Python,Placed,7.51
+515,Female,ME,8.29,1,3,0,Python,Placed,16.43
+516,Female,CE,8.63,3,5,3,Java,Placed,8.76
+517,Female,ME,8.76,1,4,4,SQL,Placed,14.08
+518,Male,ME,7.58,0,1,0,C++,Not Placed,0.0
+519,Male,ME,8.37,3,5,0,C++,Placed,10.8
+520,Female,AI/ML,9.47,1,4,2,Python,Not Placed,0.0
+521,Male,CE,7.32,2,4,2,AWS,Placed,11.49
+522,Male,CE,6.82,0,4,1,SQL,Not Placed,0.0
+523,Male,CSE,8.21,0,2,4,Data Viz,Placed,9.66
+524,Male,ME,9.06,3,1,1,SQL,Placed,12.97
+525,Male,AI/ML,9.43,2,1,0,SQL,Placed,17.49
+526,Female,CSE,6.73,3,5,2,Python,Placed,5.8
+527,Male,IT,9.01,2,4,3,Python,Placed,6.34
+528,Female,CE,9.4,3,5,3,Java,Placed,17.37
+529,Male,CE,7.42,1,2,2,C++,Placed,4.57
+530,Female,CSE,6.83,0,4,0,SQL,Placed,8.64
+531,Female,AI/ML,9.22,2,5,0,Java,Placed,12.9
+532,Male,AI/ML,9.0,3,3,0,SQL,Not Placed,0.0
+533,Female,CE,8.64,0,3,4,C++,Placed,9.42
+534,Female,IT,9.62,2,1,3,Data Viz,Placed,5.35
+535,Female,ECE,7.92,2,2,3,SQL,Placed,16.44
+536,Male,ME,7.7,2,1,3,SQL,Placed,12.66
+537,Male,ECE,7.97,1,3,4,Data Viz,Placed,6.99
+538,Male,AI/ML,6.98,3,4,1,Java,Placed,17.3
+539,Male,ECE,8.11,1,5,0,AWS,Not Placed,0.0
+540,Female,ME,9.33,2,1,4,SQL,Not Placed,0.0
+541,Female,ECE,9.44,1,1,0,SQL,Not Placed,0.0
+542,Female,CSE,9.35,1,2,2,Python,Placed,9.94
+543,Female,ME,6.89,0,4,3,AWS,Placed,16.77
+544,Female,IT,9.76,0,4,3,SQL,Not Placed,0.0
+545,Female,IT,9.22,0,4,0,Data Viz,Placed,11.84
+546,Female,AI/ML,9.72,2,3,2,Data Viz,Not Placed,0.0
+547,Female,AI/ML,8.29,1,5,0,C++,Placed,8.48
+548,Male,CE,9.52,1,3,0,Java,Placed,16.21
+549,Female,CE,8.02,0,3,1,AWS,Not Placed,0.0
+550,Female,IT,7.42,2,1,1,AWS,Placed,14.19
+551,Male,CE,9.14,1,4,4,Java,Not Placed,0.0
+552,Male,ECE,8.34,0,3,4,Java,Placed,13.22
+553,Male,CE,7.47,1,2,2,AWS,Not Placed,0.0
+554,Male,IT,7.03,2,1,4,Data Viz,Placed,14.72
+555,Male,ME,8.01,1,2,4,Java,Placed,4.83
+556,Male,AI/ML,9.08,3,4,0,Java,Placed,12.08
+557,Male,ECE,9.41,2,3,4,Data Viz,Placed,10.86
+558,Male,ECE,7.81,1,3,4,Python,Not Placed,0.0
+559,Male,AI/ML,8.28,1,5,3,Python,Placed,14.75
+560,Female,CE,6.87,3,1,4,C++,Not Placed,0.0
+561,Male,AI/ML,7.99,3,1,0,C++,Placed,9.46
+562,Female,IT,9.07,3,2,2,Data Viz,Placed,15.65
+563,Male,CE,8.0,0,1,3,Data Viz,Not Placed,0.0
+564,Male,CSE,7.7,0,5,4,Java,Not Placed,0.0
+565,Female,ME,6.99,1,1,1,Python,Placed,6.25
+566,Male,CE,6.62,2,3,4,Java,Placed,10.84
+567,Female,AI/ML,7.3,1,5,3,AWS,Placed,17.96
+568,Female,AI/ML,7.6,0,4,1,Data Viz,Placed,13.71
+569,Male,CE,9.18,0,2,2,C++,Placed,16.44
+570,Female,CE,8.74,0,4,1,C++,Not Placed,0.0
+571,Male,CSE,8.87,1,4,0,SQL,Placed,17.32
+572,Female,CSE,9.63,0,2,2,Python,Placed,9.92
+573,Female,ECE,6.74,2,3,0,Python,Placed,9.74
+574,Female,AI/ML,7.57,3,3,4,SQL,Placed,12.72
+575,Male,CE,8.09,0,3,3,Python,Placed,13.41
+576,Female,AI/ML,6.66,3,1,2,Java,Placed,9.95
+577,Male,IT,8.44,1,1,3,AWS,Placed,13.24
+578,Male,ECE,8.5,1,4,2,C++,Placed,12.91
+579,Female,CE,8.85,1,4,4,SQL,Not Placed,0.0
+580,Female,IT,7.91,2,3,0,Data Viz,Placed,6.73
+581,Male,IT,8.32,2,4,0,Java,Placed,9.71
+582,Female,ME,9.63,2,2,2,SQL,Placed,13.11
+583,Male,ME,9.22,3,2,2,AWS,Placed,8.28
+584,Female,ECE,6.94,3,2,4,Java,Placed,8.55
+585,Male,ME,9.27,0,1,1,Data Viz,Not Placed,0.0
+586,Female,ME,7.94,1,3,1,Data Viz,Placed,5.22
+587,Male,IT,7.29,3,5,3,SQL,Not Placed,0.0
+588,Female,IT,6.7,2,2,3,C++,Not Placed,0.0
+589,Female,ME,8.96,0,3,0,SQL,Not Placed,0.0
+590,Male,CE,7.45,0,3,0,Data Viz,Placed,14.14
+591,Female,AI/ML,8.27,3,3,3,C++,Not Placed,0.0
+592,Female,ECE,6.65,2,4,0,SQL,Not Placed,0.0
+593,Male,ECE,6.77,1,2,2,C++,Not Placed,0.0
+594,Female,ECE,7.34,1,2,2,Data Viz,Not Placed,0.0
+595,Female,IT,7.88,3,5,4,Python,Placed,14.71
+596,Female,ME,9.74,2,5,0,Java,Placed,8.43
+597,Male,ECE,9.58,3,5,0,Java,Placed,11.98
+598,Male,ME,9.5,3,4,1,SQL,Not Placed,0.0
+599,Male,AI/ML,8.45,3,2,4,AWS,Placed,12.54
+600,Male,CE,7.04,0,3,4,SQL,Placed,10.62
+601,Female,CSE,7.55,0,3,0,Data Viz,Not Placed,0.0
+602,Male,CSE,6.83,2,1,1,Java,Placed,12.32
+603,Male,CSE,8.92,1,4,2,C++,Not Placed,0.0
+604,Female,CE,9.7,3,5,4,Python,Placed,13.17
+605,Female,CE,7.13,0,5,4,C++,Placed,4.5
+606,Female,AI/ML,7.84,0,1,0,Java,Placed,7.55
+607,Male,CE,7.67,0,2,0,C++,Placed,14.27
+608,Female,CE,6.84,0,2,1,Python,Placed,10.61
+609,Female,ME,9.08,3,4,2,SQL,Placed,14.65
+610,Male,ECE,7.47,0,2,3,AWS,Not Placed,0.0
+611,Female,CSE,8.19,3,5,3,AWS,Placed,6.79
+612,Female,ME,9.42,2,1,2,Java,Placed,16.21
+613,Male,AI/ML,9.17,3,3,1,C++,Placed,5.04
+614,Male,ECE,7.25,1,3,0,C++,Not Placed,0.0
+615,Female,ME,7.13,2,5,1,Java,Placed,11.32
+616,Female,IT,8.81,0,1,0,Python,Placed,6.13
+617,Male,AI/ML,8.59,1,5,4,Python,Placed,15.53
+618,Male,IT,8.19,3,3,3,C++,Placed,15.6
+619,Female,CE,8.96,1,4,0,Python,Not Placed,0.0
+620,Male,IT,9.54,2,2,1,Python,Placed,6.49
+621,Male,ME,7.3,2,3,0,C++,Placed,14.76
+622,Female,CSE,9.52,3,5,0,Java,Not Placed,0.0
+623,Male,ECE,6.99,3,5,4,AWS,Not Placed,0.0
+624,Male,IT,8.46,1,5,1,C++,Not Placed,0.0
+625,Male,AI/ML,6.56,1,4,3,C++,Placed,10.92
+626,Male,AI/ML,6.58,2,5,2,Java,Placed,12.55
+627,Male,IT,6.97,3,4,4,SQL,Placed,11.93
+628,Female,ME,7.48,3,1,0,Java,Placed,13.73
+629,Female,CSE,6.86,3,4,1,Python,Placed,10.48
+630,Female,ECE,7.34,2,1,1,Data Viz,Not Placed,0.0
+631,Male,CE,9.29,1,5,3,Java,Placed,12.46
+632,Female,AI/ML,8.04,0,2,2,AWS,Placed,14.85
+633,Female,CE,6.93,0,4,2,AWS,Placed,10.38
+634,Female,CSE,7.43,0,4,3,Python,Placed,6.67
+635,Female,ME,7.2,0,3,2,Java,Not Placed,0.0
+636,Female,CE,8.66,3,3,2,C++,Not Placed,0.0
+637,Female,IT,9.43,0,1,0,AWS,Placed,13.61
+638,Male,AI/ML,9.63,1,4,2,Data Viz,Placed,8.85
+639,Male,IT,7.4,0,2,0,SQL,Not Placed,0.0
+640,Male,CE,7.87,2,1,4,Data Viz,Placed,14.0
+641,Female,ME,8.79,2,2,0,Data Viz,Not Placed,0.0
+642,Female,CSE,9.63,2,4,0,Data Viz,Placed,11.4
+643,Female,ECE,7.61,1,4,2,Python,Placed,12.8
+644,Female,AI/ML,9.04,1,4,0,Java,Placed,17.33
+645,Male,ME,8.42,3,1,3,Python,Placed,6.87
+646,Male,AI/ML,6.98,0,4,2,C++,Not Placed,0.0
+647,Male,ECE,9.49,1,2,0,Java,Placed,14.43
+648,Male,AI/ML,7.58,3,3,0,Data Viz,Placed,17.19
+649,Female,AI/ML,7.21,0,3,1,Java,Placed,13.23
+650,Male,ME,9.22,1,2,1,Python,Placed,15.83
+651,Female,CSE,8.52,3,4,3,Python,Not Placed,0.0
+652,Male,ME,7.25,2,2,2,AWS,Placed,9.03
+653,Female,ECE,9.59,3,3,0,SQL,Placed,7.45
+654,Female,ME,8.42,3,5,2,Java,Placed,17.17
+655,Male,CSE,9.55,3,3,1,SQL,Not Placed,0.0
+656,Male,CSE,7.2,1,3,2,Java,Not Placed,0.0
+657,Male,CE,8.88,0,2,4,Data Viz,Placed,6.51
+658,Male,ME,8.77,1,3,2,Python,Not Placed,0.0
+659,Male,CSE,9.47,1,3,3,Java,Placed,16.65
+660,Female,AI/ML,6.67,0,3,1,SQL,Placed,5.68
+661,Female,CE,7.99,1,3,2,SQL,Placed,17.17
+662,Female,ME,8.18,0,3,0,Java,Not Placed,0.0
+663,Female,ME,6.85,1,5,4,SQL,Placed,17.16
+664,Male,IT,9.67,2,4,4,Python,Not Placed,0.0
+665,Male,ME,7.87,1,1,1,Data Viz,Placed,6.11
+666,Female,CSE,8.01,2,4,2,SQL,Placed,7.69
+667,Male,AI/ML,8.53,3,1,3,SQL,Placed,10.77
+668,Female,CSE,7.28,1,2,4,Java,Placed,9.65
+669,Female,CSE,9.36,3,3,1,SQL,Not Placed,0.0
+670,Female,ECE,9.38,3,3,1,AWS,Placed,14.1
+671,Male,AI/ML,7.57,0,5,1,Data Viz,Placed,9.68
+672,Female,AI/ML,7.94,1,3,1,Python,Placed,11.24
+673,Female,CE,7.07,0,1,0,SQL,Placed,6.37
+674,Female,CE,9.67,2,2,0,Data Viz,Placed,10.08
+675,Male,CSE,7.69,3,1,0,AWS,Not Placed,0.0
+676,Female,ME,9.19,2,1,4,SQL,Placed,11.09
+677,Male,CSE,7.74,0,1,4,Python,Placed,16.39
+678,Male,ECE,7.14,3,2,2,C++,Placed,13.4
+679,Female,AI/ML,8.3,2,3,2,C++,Placed,16.44
+680,Male,IT,7.12,1,2,3,Java,Placed,6.03
+681,Female,CSE,8.66,1,1,3,Data Viz,Placed,14.47
+682,Female,CSE,8.17,2,1,0,Java,Placed,8.96
+683,Female,CSE,9.23,1,3,1,Data Viz,Not Placed,0.0
+684,Male,ECE,8.45,1,1,0,AWS,Placed,6.66
+685,Female,ME,8.56,3,3,0,Data Viz,Placed,8.15
+686,Male,ME,8.25,3,4,2,Java,Placed,5.18
+687,Female,ME,7.33,3,4,2,SQL,Not Placed,0.0
+688,Female,ME,7.0,2,2,2,Java,Placed,11.25
+689,Female,CE,9.52,1,2,4,SQL,Placed,12.68
+690,Male,AI/ML,6.72,3,4,0,AWS,Placed,17.05
+691,Male,AI/ML,8.05,0,2,2,Data Viz,Not Placed,0.0
+692,Female,IT,6.86,2,3,0,Java,Placed,13.11
+693,Female,CE,6.89,0,5,0,C++,Not Placed,0.0
+694,Female,ME,8.19,0,5,3,C++,Not Placed,0.0
+695,Female,ME,8.01,2,4,4,AWS,Not Placed,0.0
+696,Male,ME,8.93,2,5,3,Data Viz,Placed,5.17
+697,Male,CE,9.59,0,4,2,SQL,Not Placed,0.0
+698,Female,CSE,7.41,0,3,2,AWS,Not Placed,0.0
+699,Male,CE,7.29,0,1,4,Java,Not Placed,0.0
+700,Female,ECE,9.18,0,1,4,Java,Placed,14.13
+701,Male,CE,8.78,3,1,0,AWS,Not Placed,0.0
+702,Female,CE,9.28,2,4,3,Python,Placed,7.07
+703,Male,ME,7.95,0,5,2,Java,Placed,10.56
+704,Female,CSE,7.89,0,3,2,Java,Placed,6.51
+705,Female,ME,9.5,2,2,4,Java,Not Placed,0.0
+706,Female,CE,9.09,2,5,0,Python,Not Placed,0.0
+707,Male,IT,6.61,1,1,3,Java,Placed,5.77
+708,Female,CSE,7.85,1,1,3,AWS,Placed,12.41
+709,Female,ECE,8.57,0,2,2,Java,Placed,8.16
+710,Male,AI/ML,9.06,0,2,4,Python,Placed,14.43
+711,Male,CE,7.77,0,5,2,C++,Placed,10.4
+712,Female,AI/ML,7.67,0,3,0,C++,Placed,8.97
+713,Female,CSE,8.38,0,1,2,Python,Placed,8.25
+714,Male,IT,7.44,2,1,3,SQL,Placed,8.81
+715,Female,AI/ML,9.33,0,1,1,Data Viz,Placed,12.49
+716,Female,AI/ML,7.26,2,1,0,Data Viz,Placed,9.51
+717,Male,ECE,7.81,2,2,2,AWS,Placed,10.86
+718,Male,AI/ML,7.72,0,2,4,Data Viz,Placed,10.12
+719,Female,CSE,7.85,3,3,4,Data Viz,Placed,6.82
+720,Male,ECE,8.52,0,1,1,AWS,Placed,16.21
+721,Female,AI/ML,8.5,2,2,4,Java,Placed,9.67
+722,Male,CE,6.96,3,1,3,Data Viz,Placed,5.33
+723,Female,ME,8.65,1,4,1,AWS,Not Placed,0.0
+724,Female,ME,9.43,3,3,3,AWS,Not Placed,0.0
+725,Male,IT,8.61,0,3,1,Java,Not Placed,0.0
+726,Female,IT,9.37,1,1,3,Python,Placed,5.15
+727,Male,AI/ML,8.86,3,4,3,Java,Placed,8.64
+728,Female,CSE,7.48,3,4,4,SQL,Placed,7.11
+729,Female,ME,8.47,2,2,1,SQL,Placed,5.3
+730,Female,IT,8.33,2,5,1,Python,Placed,8.31
+731,Female,AI/ML,7.77,3,5,3,Java,Placed,16.02
+732,Male,ECE,8.42,3,5,0,Python,Placed,14.35
+733,Male,AI/ML,6.89,0,2,4,AWS,Placed,10.29
+734,Male,ECE,9.44,3,4,3,Data Viz,Placed,8.25
+735,Female,ME,8.56,1,1,1,Python,Placed,4.66
+736,Female,CE,8.92,0,5,1,AWS,Placed,6.52
+737,Male,AI/ML,6.94,0,3,4,SQL,Placed,16.01
+738,Male,CSE,9.7,1,5,0,SQL,Not Placed,0.0
+739,Female,AI/ML,7.66,1,2,0,C++,Placed,10.44
+740,Male,ECE,7.98,2,2,0,AWS,Not Placed,0.0
+741,Female,IT,6.83,0,4,2,Data Viz,Placed,12.35
+742,Female,CSE,8.87,2,3,4,SQL,Placed,10.99
+743,Male,AI/ML,9.57,2,3,2,Data Viz,Not Placed,0.0
+744,Female,IT,7.49,2,3,2,Data Viz,Not Placed,0.0
+745,Female,AI/ML,9.76,3,2,4,Java,Not Placed,0.0
+746,Male,CE,6.7,3,4,3,Data Viz,Not Placed,0.0
+747,Female,IT,8.3,2,1,2,Python,Placed,6.8
+748,Female,ECE,9.75,2,2,4,Python,Placed,11.69
+749,Female,IT,8.56,0,1,3,C++,Placed,15.17
+750,Female,ME,9.31,3,5,1,AWS,Placed,12.24
+751,Female,CE,8.68,2,4,0,Java,Placed,7.84
+752,Female,CE,7.56,1,4,2,Python,Not Placed,0.0
+753,Male,ECE,8.17,0,3,0,SQL,Placed,14.42
+754,Female,CSE,7.95,0,1,1,C++,Placed,16.68
+755,Female,ME,7.69,3,4,4,SQL,Placed,15.48
+756,Female,ECE,6.86,3,5,3,Python,Placed,13.66
+757,Male,IT,8.62,0,4,0,SQL,Not Placed,0.0
+758,Male,IT,7.52,2,1,0,SQL,Placed,16.85
+759,Male,AI/ML,6.82,3,2,3,Java,Not Placed,0.0
+760,Female,ECE,9.46,3,2,4,AWS,Placed,16.48
+761,Female,ME,7.57,2,1,1,SQL,Placed,14.89
+762,Female,ME,7.12,2,4,2,Python,Placed,16.72
+763,Male,ME,7.8,1,3,2,Data Viz,Placed,11.17
+764,Female,CE,8.92,1,5,1,Python,Placed,14.81
+765,Male,CE,7.03,3,2,2,Python,Not Placed,0.0
+766,Female,CSE,7.28,0,4,0,Java,Placed,5.87
+767,Male,AI/ML,7.7,3,2,0,C++,Not Placed,0.0
+768,Female,CSE,6.86,1,5,2,Java,Not Placed,0.0
+769,Male,ME,8.06,0,5,1,SQL,Not Placed,0.0
+770,Female,ECE,7.84,0,5,4,AWS,Not Placed,0.0
+771,Male,AI/ML,8.36,0,3,0,AWS,Placed,6.93
+772,Female,ME,8.33,2,2,0,AWS,Placed,9.55
+773,Male,ME,6.94,0,1,0,Java,Placed,6.73
+774,Male,CSE,9.36,1,2,1,C++,Placed,8.79
+775,Male,ECE,8.01,1,3,2,Python,Placed,11.2
+776,Female,IT,7.66,1,3,3,AWS,Placed,11.82
+777,Female,IT,7.9,1,5,3,Java,Placed,17.01
+778,Female,CSE,7.16,1,2,2,SQL,Placed,6.16
+779,Female,ME,9.49,2,5,3,AWS,Placed,8.23
+780,Female,ECE,7.06,2,2,2,Python,Placed,12.23
+781,Female,ME,9.73,2,5,3,C++,Not Placed,0.0
+782,Male,ECE,7.73,0,4,1,C++,Placed,8.79
+783,Male,ECE,8.31,2,4,0,AWS,Placed,9.25
+784,Female,ME,8.43,3,5,2,Java,Placed,16.39
+785,Male,CE,8.95,0,3,4,SQL,Not Placed,0.0
+786,Male,ECE,7.5,3,1,3,Java,Placed,5.2
+787,Female,ECE,9.31,2,1,0,Python,Placed,10.28
+788,Female,IT,7.26,1,2,2,Java,Placed,15.79
+789,Male,CE,7.47,3,4,0,C++,Placed,15.99
+790,Female,ECE,8.47,2,2,1,Data Viz,Not Placed,0.0
+791,Male,CE,7.59,0,1,1,C++,Not Placed,0.0
+792,Female,ME,7.12,1,3,4,C++,Placed,12.86
+793,Female,CE,7.91,0,1,2,Data Viz,Placed,13.13
+794,Female,IT,7.63,3,1,4,AWS,Placed,13.21
+795,Male,ME,9.69,3,5,4,C++,Placed,9.46
+796,Female,IT,8.69,0,5,3,Java,Placed,13.84
+797,Female,CE,7.9,1,3,4,AWS,Placed,6.93
+798,Male,IT,8.94,3,4,2,Java,Placed,14.43
+799,Female,CSE,8.37,0,1,1,Data Viz,Placed,16.43
+800,Male,CSE,6.94,1,4,4,Java,Placed,5.52
+801,Male,CSE,8.77,2,4,0,C++,Placed,10.74
+802,Male,CSE,9.59,1,4,0,AWS,Placed,5.13
+803,Female,IT,9.42,2,5,0,SQL,Placed,12.22
+804,Female,IT,9.17,1,2,4,SQL,Not Placed,0.0
+805,Female,AI/ML,8.81,3,2,1,AWS,Placed,14.33
+806,Male,CSE,7.95,3,4,1,SQL,Placed,7.29
+807,Male,CSE,9.01,1,5,0,C++,Placed,17.14
+808,Male,CSE,6.71,2,1,1,Java,Not Placed,0.0
+809,Male,IT,9.31,3,4,2,Python,Not Placed,0.0
+810,Male,CE,7.0,1,1,1,SQL,Not Placed,0.0
+811,Male,CSE,9.28,3,1,4,AWS,Placed,12.95
+812,Female,ECE,9.61,0,2,0,Java,Placed,9.0
+813,Male,CSE,6.69,3,3,4,AWS,Placed,17.85
+814,Male,CE,9.66,0,5,0,Data Viz,Placed,5.03
+815,Male,IT,7.37,1,5,2,Python,Not Placed,0.0
+816,Male,ECE,6.64,3,3,1,AWS,Placed,15.0
+817,Female,CSE,9.53,1,3,4,AWS,Placed,6.95
+818,Male,ECE,8.58,0,1,4,C++,Not Placed,0.0
+819,Female,ME,6.5,1,5,3,Java,Placed,11.79
+820,Male,ECE,9.34,0,1,3,SQL,Not Placed,0.0
+821,Male,CSE,9.16,1,4,0,AWS,Placed,12.65
+822,Female,AI/ML,8.54,1,1,0,Data Viz,Placed,17.65
+823,Male,CSE,8.75,2,2,3,Java,Placed,4.67
+824,Female,ME,6.65,3,4,4,SQL,Placed,9.19
+825,Male,CE,7.2,0,3,2,Python,Placed,8.17
+826,Female,ECE,8.95,3,4,3,Python,Placed,7.1
+827,Male,IT,8.76,3,2,3,Data Viz,Placed,10.95
+828,Male,AI/ML,7.16,1,4,3,Python,Placed,11.05
+829,Female,CE,6.96,2,1,0,AWS,Placed,12.99
+830,Female,IT,6.67,1,5,4,SQL,Placed,15.33
+831,Female,ME,9.13,3,4,1,Java,Not Placed,0.0
+832,Female,ECE,7.19,0,4,3,AWS,Placed,5.07
+833,Female,CSE,7.45,1,4,4,AWS,Placed,15.31
+834,Female,IT,8.77,3,2,3,AWS,Not Placed,0.0
+835,Female,ME,7.66,3,4,4,AWS,Placed,13.74
+836,Male,CE,9.17,3,1,2,Python,Placed,8.98
+837,Male,AI/ML,8.18,3,3,2,Data Viz,Not Placed,0.0
+838,Female,IT,6.85,2,5,1,Java,Placed,4.78
+839,Male,ME,6.92,3,1,4,C++,Placed,11.48
+840,Female,ECE,7.19,1,2,1,Java,Placed,9.86
+841,Female,ME,8.06,2,2,1,SQL,Not Placed,0.0
+842,Male,IT,8.9,3,2,1,Java,Placed,9.93
+843,Male,CE,9.57,0,1,4,C++,Placed,15.55
+844,Male,AI/ML,8.89,0,2,1,Data Viz,Placed,16.69
+845,Female,CSE,8.86,2,1,0,Data Viz,Not Placed,0.0
+846,Male,IT,8.19,3,2,1,Java,Placed,15.0
+847,Male,IT,8.6,3,3,0,Java,Placed,7.84
+848,Female,IT,8.73,0,5,1,C++,Not Placed,0.0
+849,Male,AI/ML,7.57,0,5,3,SQL,Placed,9.37
+850,Female,CSE,8.39,0,2,3,SQL,Placed,8.31
+851,Female,IT,6.83,1,3,4,C++,Placed,6.53
+852,Male,AI/ML,7.08,2,3,4,C++,Placed,13.37
+853,Female,CSE,7.63,2,3,0,Python,Placed,9.63
+854,Female,ECE,9.67,1,2,4,SQL,Placed,4.82
+855,Female,CE,7.39,0,4,4,Java,Placed,5.69
+856,Male,IT,9.42,1,4,3,Data Viz,Placed,8.53
+857,Female,ECE,6.6,0,5,1,Java,Not Placed,0.0
+858,Female,CSE,9.34,1,4,2,AWS,Placed,13.58
+859,Male,AI/ML,7.2,1,3,3,AWS,Placed,9.91
+860,Male,ME,8.72,0,2,3,Python,Not Placed,0.0
+861,Male,CE,7.34,0,3,0,Data Viz,Not Placed,0.0
+862,Male,CE,8.29,0,2,2,Data Viz,Placed,11.82
+863,Male,CE,7.0,2,1,2,C++,Not Placed,0.0
+864,Male,ME,8.98,0,1,0,AWS,Placed,14.74
+865,Male,CSE,7.2,3,4,4,Java,Not Placed,0.0
+866,Female,CSE,9.73,0,1,2,Python,Placed,5.51
+867,Female,AI/ML,6.71,2,3,4,C++,Not Placed,0.0
+868,Female,ECE,9.32,1,1,0,AWS,Placed,4.9
+869,Male,ME,7.05,2,4,4,Java,Not Placed,0.0
+870,Male,CE,6.59,1,4,2,Python,Placed,8.35
+871,Male,ECE,8.58,2,4,3,AWS,Placed,12.22
+872,Male,CE,8.08,3,3,0,Python,Placed,8.92
+873,Female,AI/ML,9.14,0,5,3,AWS,Placed,8.35
+874,Male,CSE,7.1,0,5,4,Python,Placed,13.34
+875,Female,AI/ML,9.48,2,4,1,AWS,Placed,11.05
+876,Female,AI/ML,6.74,0,4,3,Java,Placed,11.75
+877,Male,AI/ML,9.35,0,3,4,Java,Not Placed,0.0
+878,Male,ME,9.33,2,1,4,AWS,Placed,8.77
+879,Female,CE,6.91,3,1,4,SQL,Not Placed,0.0
+880,Female,IT,8.66,2,2,1,Data Viz,Not Placed,0.0
+881,Female,IT,6.59,1,2,4,SQL,Placed,6.85
+882,Female,ME,7.14,3,2,4,C++,Placed,16.0
+883,Male,AI/ML,6.64,1,4,1,Python,Not Placed,0.0
+884,Male,ECE,6.81,1,1,0,Python,Not Placed,0.0
+885,Male,ME,8.99,1,2,3,Python,Placed,9.33
+886,Female,ECE,8.83,2,3,3,C++,Placed,15.15
+887,Male,ECE,7.1,0,2,2,AWS,Placed,10.59
+888,Male,AI/ML,7.85,1,4,3,Python,Placed,11.93
+889,Male,CE,9.69,3,4,4,C++,Placed,9.81
+890,Female,AI/ML,7.91,3,5,4,Java,Placed,16.84
+891,Male,ECE,8.91,1,1,2,C++,Placed,13.74
+892,Female,CSE,7.4,0,5,4,Java,Placed,4.77
+893,Female,IT,9.13,0,1,1,SQL,Not Placed,0.0
+894,Male,AI/ML,8.31,3,1,2,Java,Placed,9.83
+895,Male,ECE,8.5,1,4,3,Java,Placed,9.54
+896,Male,CE,7.9,3,3,1,SQL,Placed,16.87
+897,Male,ME,8.75,3,4,0,Data Viz,Placed,13.96
+898,Female,AI/ML,9.63,1,3,1,C++,Placed,7.12
+899,Male,IT,7.13,1,3,3,C++,Placed,5.65
+900,Female,CSE,8.66,3,2,2,Data Viz,Placed,6.48
+901,Female,IT,8.98,3,4,3,Java,Not Placed,0.0
+902,Female,CE,7.22,3,2,0,AWS,Placed,14.57
+903,Female,CSE,8.72,3,2,1,SQL,Not Placed,0.0
+904,Female,CE,9.31,2,3,4,SQL,Placed,12.43
+905,Male,IT,9.59,1,2,3,Python,Placed,13.46
+906,Male,AI/ML,9.52,3,3,1,AWS,Placed,15.57
+907,Male,ECE,9.62,1,1,3,Python,Placed,11.32
+908,Male,CSE,7.69,3,4,0,Java,Not Placed,0.0
+909,Male,CSE,9.55,3,2,0,SQL,Not Placed,0.0
+910,Male,ECE,8.54,1,1,1,SQL,Not Placed,0.0
+911,Female,ME,7.94,1,5,1,Java,Placed,15.16
+912,Female,ME,6.74,2,2,0,C++,Placed,11.39
+913,Female,ME,7.26,3,5,2,SQL,Not Placed,0.0
+914,Female,ME,6.81,3,4,4,AWS,Placed,13.31
+915,Female,ECE,9.12,3,2,0,SQL,Placed,8.84
+916,Male,AI/ML,7.22,2,2,3,C++,Placed,14.9
+917,Male,ME,7.76,0,3,0,AWS,Placed,6.81
+918,Female,ECE,7.06,3,1,4,Java,Placed,8.39
+919,Male,CSE,6.63,3,4,3,Python,Placed,15.5
+920,Male,CSE,8.87,2,5,4,Python,Placed,13.68
+921,Male,CSE,8.67,2,2,3,Data Viz,Not Placed,0.0
+922,Male,AI/ML,9.08,3,5,2,AWS,Placed,17.22
+923,Male,CSE,8.9,2,5,3,C++,Placed,8.88
+924,Male,ME,6.86,2,3,4,AWS,Placed,10.84
+925,Male,CSE,9.26,2,5,3,Data Viz,Placed,16.14
+926,Female,ME,6.88,0,4,2,AWS,Not Placed,0.0
+927,Female,ECE,8.76,2,5,2,AWS,Placed,12.61
+928,Male,ME,9.65,3,5,2,SQL,Placed,7.44
+929,Female,CE,6.6,3,3,2,AWS,Placed,13.81
+930,Female,ME,8.79,1,4,0,Data Viz,Not Placed,0.0
+931,Female,AI/ML,8.98,1,2,2,Python,Not Placed,0.0
+932,Male,AI/ML,9.71,0,5,0,Python,Not Placed,0.0
+933,Female,CE,8.11,2,2,0,SQL,Placed,11.86
+934,Female,AI/ML,9.07,3,4,4,AWS,Placed,6.84
+935,Female,CSE,7.82,3,5,4,Data Viz,Placed,17.65
+936,Female,AI/ML,8.69,1,2,1,AWS,Placed,9.58
+937,Female,CE,8.68,0,2,4,SQL,Not Placed,0.0
+938,Male,ME,8.12,3,2,1,SQL,Not Placed,0.0
+939,Female,CSE,6.9,1,5,4,SQL,Placed,16.03
+940,Female,AI/ML,8.68,2,3,1,Python,Not Placed,0.0
+941,Female,CE,9.46,2,5,2,C++,Placed,8.63
+942,Female,ECE,8.48,3,1,4,SQL,Not Placed,0.0
+943,Male,AI/ML,6.81,2,1,2,SQL,Placed,9.42
+944,Female,ECE,7.99,1,2,4,C++,Placed,12.33
+945,Female,ME,6.8,3,1,3,SQL,Placed,12.06
+946,Male,AI/ML,9.0,0,5,1,Java,Placed,12.18
+947,Male,ME,8.06,0,1,0,AWS,Placed,17.42
+948,Female,CSE,7.94,1,2,3,Data Viz,Placed,13.27
+949,Male,CSE,7.71,2,5,4,Data Viz,Placed,16.45
+950,Male,IT,7.49,1,3,4,AWS,Placed,8.41
+951,Female,CE,9.06,1,3,0,SQL,Placed,17.13
+952,Male,IT,9.39,0,1,1,AWS,Placed,12.33
+953,Female,AI/ML,8.2,2,5,2,AWS,Placed,6.95
+954,Female,ME,7.98,2,3,3,SQL,Placed,11.12
+955,Female,CSE,7.84,3,5,2,Python,Placed,7.39
+956,Male,CSE,7.46,3,2,1,Python,Placed,17.49
+957,Female,CE,7.51,0,1,4,C++,Placed,4.94
+958,Female,AI/ML,8.42,0,5,0,Java,Placed,9.22
+959,Female,ECE,9.01,1,1,2,SQL,Placed,10.43
+960,Male,ECE,9.14,3,4,3,SQL,Placed,8.39
+961,Male,CSE,9.26,3,2,4,AWS,Placed,4.64
+962,Female,CSE,9.64,2,2,0,C++,Placed,15.03
+963,Female,IT,8.35,2,1,3,Java,Not Placed,0.0
+964,Female,AI/ML,7.65,0,3,3,AWS,Placed,6.28
+965,Male,ME,7.52,0,2,1,Python,Not Placed,0.0
+966,Female,CE,8.98,3,1,2,Java,Not Placed,0.0
+967,Female,ECE,6.57,2,3,3,SQL,Not Placed,0.0
+968,Female,IT,6.53,2,3,4,Data Viz,Placed,10.46
+969,Female,CSE,8.41,2,5,1,C++,Not Placed,0.0
+970,Female,ME,9.64,0,4,0,SQL,Placed,14.75
+971,Female,AI/ML,8.0,3,5,4,C++,Not Placed,0.0
+972,Male,ECE,7.44,2,3,2,Data Viz,Not Placed,0.0
+973,Male,ECE,9.25,3,5,1,Python,Placed,16.15
+974,Female,ECE,8.62,3,1,2,C++,Placed,8.43
+975,Male,CE,9.64,0,2,1,AWS,Not Placed,0.0
+976,Female,IT,7.56,0,1,1,C++,Placed,8.02
+977,Female,AI/ML,9.21,1,1,4,AWS,Placed,5.62
+978,Male,CSE,7.5,0,4,1,C++,Placed,10.56
+979,Male,CSE,9.21,0,1,3,Python,Placed,14.28
+980,Male,ECE,9.73,2,1,2,SQL,Not Placed,0.0
+981,Female,CE,9.7,2,3,1,C++,Placed,10.59
+982,Female,IT,6.74,3,3,4,Data Viz,Placed,17.11
+983,Female,IT,7.14,3,2,1,SQL,Placed,12.56
+984,Male,AI/ML,7.47,2,3,3,Java,Placed,12.96
+985,Female,CE,6.62,0,2,0,Python,Placed,16.85
+986,Male,CSE,7.04,1,4,0,Data Viz,Placed,8.67
+987,Male,CSE,8.37,2,1,4,C++,Placed,14.67
+988,Female,IT,6.78,0,4,0,AWS,Placed,10.95
+989,Male,CE,6.71,0,2,1,Java,Placed,9.4
+990,Male,ECE,7.73,0,1,4,Java,Placed,5.8
+991,Male,CE,8.82,3,4,4,SQL,Not Placed,0.0
+992,Female,ME,7.32,3,1,2,SQL,Placed,5.87
+993,Male,CE,8.99,0,2,0,Java,Not Placed,0.0
+994,Male,ECE,6.56,3,4,0,Python,Placed,9.57
+995,Male,AI/ML,7.69,3,3,4,Data Viz,Placed,14.7
+996,Male,ME,8.12,1,3,4,SQL,Placed,16.89
+997,Male,CE,9.42,1,2,2,Data Viz,Placed,9.98
+998,Female,ME,8.28,1,4,4,Data Viz,Placed,9.36
+999,Female,ME,9.75,3,5,0,SQL,Placed,4.55
+1000,Female,IT,8.44,1,1,4,C++,Placed,14.3
+1001,Male,ECE,8.62,0,3,4,C++,Placed,11.36
+1002,Male,AI/ML,8.35,3,3,2,Python,Placed,13.46
+1003,Male,AI/ML,8.65,1,5,0,AWS,Placed,8.42
+1004,Female,AI/ML,7.31,2,5,3,SQL,Placed,8.24
+1005,Male,IT,8.97,1,5,3,SQL,Placed,9.16
+1006,Female,AI/ML,8.31,1,2,0,Java,Placed,15.22
+1007,Male,ECE,7.82,0,1,3,Data Viz,Placed,10.29
+1008,Female,CE,9.07,0,3,1,AWS,Placed,15.89
+1009,Male,ME,9.23,3,3,0,C++,Placed,11.11
+1010,Female,ME,8.12,1,1,1,Python,Placed,13.66
+1011,Female,IT,6.52,2,1,1,AWS,Not Placed,0.0
+1012,Male,ECE,6.63,3,5,1,SQL,Not Placed,0.0
+1013,Female,AI/ML,6.8,2,1,1,Data Viz,Placed,14.17
+1014,Male,CSE,8.95,0,4,0,C++,Placed,12.18
+1015,Female,CE,9.02,3,1,3,Data Viz,Placed,16.4
+1016,Male,ME,8.07,3,1,3,Java,Placed,10.66
+1017,Female,AI/ML,7.64,1,5,3,Data Viz,Placed,9.27
+1018,Female,CE,6.79,0,3,2,Python,Not Placed,0.0
+1019,Male,CSE,7.17,3,4,3,AWS,Placed,16.33
+1020,Male,ME,7.7,2,5,0,C++,Placed,10.4
+1021,Male,IT,8.81,0,2,2,Java,Not Placed,0.0
+1022,Female,AI/ML,9.53,1,5,3,SQL,Not Placed,0.0
+1023,Female,CE,7.15,1,4,0,Java,Placed,9.59
+1024,Male,CSE,9.41,2,5,0,Java,Not Placed,0.0
+1025,Female,CE,6.51,2,1,4,Python,Placed,4.73
+1026,Male,ECE,6.77,0,1,1,C++,Not Placed,0.0
+1027,Female,CSE,7.98,3,5,3,C++,Placed,9.14
+1028,Female,ME,8.43,1,1,0,Data Viz,Placed,6.48
+1029,Male,CSE,7.64,2,4,2,C++,Placed,6.67
+1030,Female,CE,8.54,0,5,0,Java,Placed,8.53
+1031,Female,ME,8.33,1,1,2,C++,Placed,16.37
+1032,Male,CSE,7.44,2,5,4,Java,Placed,6.96
+1033,Female,ECE,7.93,1,4,1,Java,Placed,5.36
+1034,Female,ME,7.76,3,4,0,C++,Placed,11.82
+1035,Male,ME,9.02,1,5,4,AWS,Placed,17.75
+1036,Female,CSE,9.32,1,3,1,AWS,Placed,12.14
+1037,Female,CE,7.84,3,4,4,C++,Placed,7.38
+1038,Female,CSE,9.64,3,4,3,AWS,Not Placed,0.0
+1039,Female,CSE,8.88,3,3,2,Java,Placed,8.53
+1040,Female,AI/ML,9.2,0,5,2,Python,Placed,10.49
+1041,Female,CSE,8.31,3,5,1,C++,Not Placed,0.0
+1042,Male,CE,8.36,0,3,4,C++,Not Placed,0.0
+1043,Female,AI/ML,8.41,1,5,2,Java,Not Placed,0.0
+1044,Male,CE,8.99,3,4,3,Data Viz,Placed,4.71
+1045,Male,CE,9.63,1,3,4,SQL,Not Placed,0.0
+1046,Male,ME,8.66,0,4,2,Data Viz,Placed,5.73
+1047,Female,CSE,7.32,1,3,0,C++,Placed,7.16
+1048,Female,CSE,9.48,1,5,1,SQL,Placed,6.02
+1049,Female,ME,6.99,1,3,1,Data Viz,Placed,17.27
+1050,Male,ME,8.2,1,5,2,C++,Placed,17.02
+1051,Male,IT,9.21,1,2,0,Python,Placed,6.57
+1052,Male,IT,8.02,0,5,0,AWS,Placed,9.94
+1053,Male,ECE,9.02,3,5,2,Java,Placed,5.76
+1054,Female,CE,6.53,3,3,0,Python,Not Placed,0.0
+1055,Female,AI/ML,6.81,2,2,3,AWS,Not Placed,0.0
+1056,Female,ECE,8.71,2,2,2,Data Viz,Not Placed,0.0
+1057,Male,ECE,7.84,0,4,2,Data Viz,Placed,17.67
+1058,Male,CE,9.58,3,1,3,C++,Placed,12.74
+1059,Female,CE,6.7,3,4,3,Python,Placed,6.2
+1060,Male,CE,6.79,2,5,2,Java,Not Placed,0.0
+1061,Male,IT,8.79,0,3,3,SQL,Placed,16.21
+1062,Female,ECE,9.62,1,3,3,Data Viz,Not Placed,0.0
+1063,Female,ECE,8.53,3,4,0,Python,Placed,4.65
+1064,Female,IT,7.39,3,5,1,Data Viz,Placed,9.7
+1065,Male,AI/ML,6.51,1,1,0,SQL,Placed,15.23
+1066,Male,ECE,9.5,0,3,4,AWS,Not Placed,0.0
+1067,Female,CSE,7.28,0,4,4,Java,Placed,13.98
+1068,Female,CSE,8.26,1,3,0,Python,Not Placed,0.0
+1069,Male,IT,7.8,2,2,4,Python,Not Placed,0.0
+1070,Female,CE,8.53,1,2,2,AWS,Placed,10.55
+1071,Female,IT,9.19,2,4,4,Java,Not Placed,0.0
+1072,Female,AI/ML,7.55,1,1,0,Data Viz,Placed,11.1
+1073,Female,IT,8.21,1,3,2,Data Viz,Not Placed,0.0
+1074,Female,ECE,8.48,2,5,2,Python,Placed,9.06
+1075,Female,AI/ML,7.34,2,4,1,C++,Not Placed,0.0
+1076,Female,IT,8.85,0,1,4,C++,Placed,11.72
+1077,Female,ME,9.45,3,1,0,Data Viz,Placed,8.67
+1078,Male,CE,9.24,1,3,2,Python,Placed,11.14
+1079,Female,ME,7.1,0,5,0,SQL,Not Placed,0.0
+1080,Male,CSE,7.91,2,2,0,SQL,Placed,17.29
+1081,Male,ECE,9.01,3,1,4,SQL,Not Placed,0.0
+1082,Female,IT,8.28,1,4,3,Data Viz,Not Placed,0.0
+1083,Male,ECE,7.99,2,4,2,SQL,Placed,17.02
+1084,Female,IT,8.19,2,4,1,Python,Not Placed,0.0
+1085,Female,CSE,8.65,0,5,2,AWS,Not Placed,0.0
+1086,Female,CSE,7.46,1,1,1,Java,Not Placed,0.0
+1087,Male,ME,7.14,2,5,4,AWS,Not Placed,0.0
+1088,Female,ME,9.69,2,5,1,SQL,Placed,11.01
+1089,Male,ECE,9.64,1,4,3,AWS,Placed,10.63
+1090,Female,ECE,9.69,1,2,4,AWS,Placed,7.99
+1091,Male,CE,8.18,1,1,0,Data Viz,Placed,14.66
+1092,Male,IT,8.69,1,2,1,SQL,Placed,5.51
+1093,Male,AI/ML,8.72,2,2,1,Python,Placed,9.64
+1094,Male,CSE,6.51,3,5,2,AWS,Placed,11.46
+1095,Female,ECE,8.63,2,2,4,Data Viz,Not Placed,0.0
+1096,Male,CE,7.55,1,4,1,AWS,Placed,9.16
+1097,Female,CE,8.57,0,1,0,Python,Placed,9.83
+1098,Male,IT,8.52,3,3,4,Java,Placed,7.24
+1099,Male,CE,9.72,1,3,3,Python,Placed,17.81
+1100,Male,ECE,7.26,0,3,2,AWS,Placed,13.39
